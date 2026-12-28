@@ -1,0 +1,1 @@
+{"hooks":{"PreToolUse":[{"matcher":"edit_file|write_file","command":"python .agents/validar-negocio.py"}]}}

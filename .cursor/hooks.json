@@ -1,0 +1,1 @@
+{"version":1,"hooks":{"beforeFileEdit":[{"command":"python .agents/validar-negocio.py"}]}}
